@@ -1,0 +1,28 @@
+============================================================
+SENTIMENT CLASSIFIER – EVALUATION REPORT
+============================================================
+
+Model     : Logistic Regression
+  Accuracy : 0.8983
+  Precision: 0.8901
+  Recall   : 0.9096
+  F1-Score : 0.8997
+
+Model     : Multinomial Naive Bayes
+  Accuracy : 0.8710
+  Precision: 0.8644
+  Recall   : 0.8813
+  F1-Score : 0.8727
+
+Best Model: Logistic Regression (F1-Score = 0.8997)
+
+Generated files:
+  results/model_comparison.csv
+  results/confusion_matrix_logistic.png
+  results/confusion_matrix_naive_bayes.png
+  results/model_accuracy_comparison.png
+  results/model_metrics_comparison.png
+  results/class_distribution.png
+  results/evaluation_report.txt
+
+============================================================
